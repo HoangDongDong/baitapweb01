@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
+  <servlet>
+    <description></description>
+    <display-name>controlllllll</display-name>
+    <servlet-name>controlllllll</servlet-name>
+    <servlet-class>dong.controlllllll</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>controlllllll</servlet-name>
+    <url-pattern>/controlllllll</url-pattern>
+  </servlet-mapping>
+  <display-name>Helloo</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+  </welcome-file-list>
+  <servlet>
+    <description></description>
+    <display-name>dong123</display-name>
+    <servlet-name>dong123</servlet-name>
+    <servlet-class>dong.dong123</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>dong123</servlet-name>
+    <url-pattern>/dong123</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <description></description>
+    <display-name>dong1234</display-name>
+    <servlet-name>dong1234</servlet-name>
+    <servlet-class>dong.dong1234</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>dong1234</servlet-name>
+    <url-pattern>/dong1234</url-pattern>
+  </servlet-mapping>
+</web-app>
